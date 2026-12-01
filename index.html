@@ -146,7 +146,7 @@
 
   // ====== КОНФИГ (строки с BUILD: заменяет build.py) ======
   var CONFIG = {"title": "Оплата на любой АЗС", "text": "Даже если вашей АЗС нет в приложении: отсканируйте QR на колонке, и оплата пройдёт как в Заправках", "bullets": [["mobile_phone", "Сканируете QR на колонке камерой приложения"], ["receipt", "Чек и история — в приложении, как обычно"]], "option": {"name": "Оплата по QR", "change": "Можно платить по QR на колонке любой АЗС"}, "exp": "8441", "num": 2, "mode": "fd"}; // BUILD:CONFIG
-  var WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwVv8VaT5PVBxzLkhcpaGdsoF4FOBIj2YsSPcHTnfa51KncUKVsAty9gItzctL2XCg/exec"; // BUILD:WEBHOOK
+  var WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbx3v1T7CSkNSMkcEmcGQNS4vGWEfNSBN48MLclG-OtVgiRrKa5Kv39-Ondq0DYyFEE/exec"; // BUILD:WEBHOOK
 
   var EXP = CONFIG.exp, VAR = CONFIG.num, MODE = CONFIG.mode;  // 'fd' — фейк-дор, 'svy' — опрос
   var TAG = MODE === 'svy' ? 'svy' : ('var' + VAR);
